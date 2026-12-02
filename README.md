@@ -5,8 +5,7 @@ sits in mpv's `scripts/` folder, so your `mpv.conf`, key bindings and scripts
 stay exactly as they are. It exists only while mpv is open.
 
 This is a clean-room implementation against mpv's client API and Jellyfin's
-official API. `jellyfin-mpv-shim` is not a dependency and none of its code is
-used. See [docs/clean-room.md](docs/clean-room.md).
+official API.
 
 ## What works
 
